@@ -19,7 +19,7 @@ const PrivacyPolicy = () => {
         as="h1"
       />
       <div className="prose prose-stone max-w-none text-charcoal/80">
-        <p>Last updated: October 2026</p>
+        <p>Last updated: December 2026</p>
         <h3>1. Introduction</h3>
         <p>
           Silvia Skin Studio ("we", "our", or "us") respects your privacy and is
@@ -76,6 +76,16 @@ const PrivacyPolicy = () => {
           >
             https://policies.google.com/privacy
           </a>
+        </p>
+        <p>
+          <strong>Cloudflare Web Analytics:</strong> we also count visits with
+          Cloudflare Web Analytics, which uses no cookies and stores nothing in
+          your browser. It sends Cloudflare the page address (without
+          parameters), the referring page, your browser and device type, country
+          and page loading times. We see only totals, for up to the last 6
+          months. Our lawful basis is our legitimate interest in knowing which
+          pages are useful. You can object by contacting us or block the script
+          in your browser. Cloudflare may process data outside the UK.
         </p>
         <p>
           You can choose to accept or decline cookies. Most web browsers
@@ -135,6 +145,7 @@ const PrivacyPolicy = () => {
             Usage Data and Technical Data described above. We keep this data in
             Google Analytics for 14 months.
           </li>
+          <li>Cloudflare: delivers the website and counts visits.</li>
           <li>
             Google Maps: the map in our contact section is provided by Google.
             When it loads, Google may receive Technical Data such as your IP
