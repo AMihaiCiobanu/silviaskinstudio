@@ -19,5 +19,10 @@ for (const [route, { image }] of Object.entries(routes)) {
     ? `  <link rel="preload" as="image" href="${image}" fetchpriority="high">\n`
     : "";
   fs.mkdirSync(`dist/${route}`, { recursive: true });
-  fs.writeFileSync(`dist/${route}/index.html`, html.replace("</head>", `${hint}</head>`));
+  // Per-route canonical and og/twitter URL in the HTML itself, so crawlers that do not run the
+  // JS (and Google before rendering) do not read the home page's canonical on every route.
+  const page = html
+    .replaceAll('"https://silviaskinstudio.co.uk/"', `"https://silviaskinstudio.co.uk/${route}/"`)
+    .replace("</head>", `${hint}</head>`);
+  fs.writeFileSync(`dist/${route}/index.html`, page);
 }

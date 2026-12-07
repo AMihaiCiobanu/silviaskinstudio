@@ -7,25 +7,25 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://silviaskinstudio.co.uk/products</loc>
+    <loc>https://silviaskinstudio.co.uk/products/</loc>
     <lastmod>2026-07-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://silviaskinstudio.co.uk/certificates</loc>
+    <loc>https://silviaskinstudio.co.uk/certificates/</loc>
     <lastmod>2026-07-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://silviaskinstudio.co.uk/privacy</loc>
+    <loc>https://silviaskinstudio.co.uk/privacy/</loc>
     <lastmod>2026-07-17</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://silviaskinstudio.co.uk/terms</loc>
+    <loc>https://silviaskinstudio.co.uk/terms/</loc>
     <lastmod>2026-07-17</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>

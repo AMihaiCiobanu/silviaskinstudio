@@ -34,8 +34,9 @@ const SEO = ({ title, description, noindex = false }) => {
   const { pathname } = useLocation();
 
   useEffect(() => {
-    const canonical =
-      SITE_URL + (pathname === "/" ? "/" : pathname.replace(/\/$/, ""));
+    // Trailing slash: each route is served from its own folder (dist/<route>/index.html),
+    // and the slashless address only redirects there.
+    const canonical = SITE_URL + pathname.replace(/\/?$/, "/");
 
     if (title) {
       document.title = title;
