@@ -137,13 +137,13 @@ const Footer = () => {
           </p>
           <div className="flex flex-wrap justify-center gap-x-6 gap-y-2">
             <a
-              href="/privacy"
+              href="/privacy/"
               className="hover:text-white transition-colors active:text-gold"
             >
               Privacy Policy
             </a>
             <a
-              href="/terms"
+              href="/terms/"
               className="hover:text-white transition-colors active:text-gold"
             >
               Terms & Conditions

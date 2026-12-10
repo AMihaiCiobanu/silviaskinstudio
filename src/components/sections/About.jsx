@@ -174,7 +174,7 @@ const About = () => {
               </div>
 
               <Link
-                to="/certificates"
+                to="/certificates/"
                 className="inline-flex items-center justify-center px-8 py-3.5 rounded-soft border border-charcoal/25 text-charcoal eyebrow text-[11px] fill-sweep hover:border-gold transition-colors duration-500 ease-luxe"
               >
                 See All Certificates

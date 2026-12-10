@@ -58,7 +58,7 @@ const CookieBanner = () => {
               improve your experience. By accepting, you agree to our use of
               cookies for site performance and analytics. Review our{" "}
               <a
-                href="/privacy"
+                href="/privacy/"
                 className="text-gold-ink underline hover:text-charcoal"
               >
                 Privacy Policy

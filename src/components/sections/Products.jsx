@@ -82,7 +82,7 @@ const Products = () => {
 
         <div className="text-center mt-16 md:mt-20">
           <Link
-            to="/products"
+            to="/products/"
             className="inline-flex items-center justify-center px-10 py-4 rounded-soft border border-white/25 text-white/80 eyebrow text-xs hover:border-gold hover:text-gold transition-colors duration-500 ease-luxe"
           >
             View All Products
